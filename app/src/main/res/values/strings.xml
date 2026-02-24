@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cheemsgood</string>
+    <string name="welcome">Welcome, player ;b</string>
+    <string name="win">CONGRATULATIONS! YOU WIN :)</string>
+    <string name="foundCheemsMaster">YOU FOUND THE MASTER! YOU WIN :)</string>
+    <string name="loose">You are a loser :(</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cheemsgood</string>
+    <string name="welcome">Bienvenido, ludopata ;b</string>
+    <string name="win">¡FELICIDADES! GANASTE :)</string>
+    <string name="foundCheemsMaster">¡ENCONTRASTE AL MASTER! GANASTE :)</string>
+    <string name="loose">Ya Perdiste :(</string>
+</resources>
