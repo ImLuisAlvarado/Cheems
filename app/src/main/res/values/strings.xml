@@ -4,4 +4,8 @@
     <string name="win">CONGRATULATIONS! YOU WIN :)</string>
     <string name="foundCheemsMaster">YOU FOUND THE MASTER! YOU WIN :)</string>
     <string name="loose">You are a loser :(</string>
+    <string name="form_name">Name:</string>
+    <string name="form_nickname">Nickname:</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_register">Register</string>
 </resources>

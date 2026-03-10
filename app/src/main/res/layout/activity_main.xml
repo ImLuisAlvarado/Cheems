@@ -117,12 +117,21 @@
             android:layout_height="wrap_content"
             android:text="Reiniciar"/>
 
-            <EditText
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"/>
-
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
 
     </LinearLayout>
+    <LinearLayout
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btn_new_winner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_register"/>
 
 
 </LinearLayout>

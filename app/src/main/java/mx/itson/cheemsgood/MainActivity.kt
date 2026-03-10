@@ -1,6 +1,7 @@
 package mx.itson.cheemsgood
 
 import android.content.Context
+import android.content.Intent
 import android.os.Build
 import android.os.Bundle
 import android.os.VibrationEffect
@@ -15,6 +16,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import mx.itson.cheemsgood.entities.Winner
 
 class MainActivity : AppCompatActivity(), View.OnClickListener {
 
@@ -35,6 +37,14 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
 
         val btnRestart = findViewById<Button>(R.id.restart)
         btnRestart.setOnClickListener(this)
+
+
+        //Winner().save(this, "Pedro Robles Bastidas", "Pedrin")
+        //Winner().getAll(this)
+
+        val btnNewWinner = findViewById<View>(R.id.btn_new_winner) as Button
+        btnNewWinner.setOnClickListener(this)
+
 
         start()
     }
@@ -172,6 +182,10 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
             R.id.card10 -> flip(10)
             R.id.card11 -> flip(11)
             R.id.card12 -> flip(12)
+            R.id.btn_new_winner -> {
+                val IntentWinnerForm = Intent(this, WinnerFormActivity::class.java)
+                startActivity(IntentWinnerForm)
+            }
         }
     }
 }
