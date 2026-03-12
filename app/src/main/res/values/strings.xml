@@ -8,4 +8,8 @@
     <string name="form_nickname">Nickname:</string>
     <string name="btn_save">Save</string>
     <string name="btn_register">Register</string>
+    <string name="register_saved">The register was saved correctly</string>
+    <string name="register_error">An error occurred, register not saved</string>
+
+
 </resources>

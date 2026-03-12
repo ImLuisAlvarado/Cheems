@@ -45,14 +45,26 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
         val btnNewWinner = findViewById<View>(R.id.btn_new_winner) as Button
         btnNewWinner.setOnClickListener(this)
 
+        Toast.makeText(this, R.string.welcome, Toast.LENGTH_LONG).show()
 
         start()
     }
 
+    fun hideNewWinnerBtn (){
+        val btnNewWinner = findViewById<View>(R.id.btn_new_winner) as Button
+        btnNewWinner.visibility = View.GONE
+    }
+
+    fun showNewWinnerBtn (){
+        val btnNewWinner = findViewById<View>(R.id.btn_new_winner) as Button
+        btnNewWinner.visibility = View.VISIBLE
+    }
+
     fun start() {
-        Toast.makeText(this, R.string.welcome, Toast.LENGTH_LONG).show()
         cardsOpened = 0
         isGameOver = false
+
+        hideNewWinnerBtn()
 
         for (i in 1..12) {
             val btnCard = findViewById<ImageButton>(
@@ -122,6 +134,7 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
             }
             btnCard.isEnabled = false
         }
+        showNewWinnerBtn()
     }
 
     fun winCheems(card: Int) {
@@ -142,6 +155,7 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
             }
             btnCard.isEnabled = false
         }
+        showNewWinnerBtn()
     }
 
     fun flip(card: Int) {
@@ -183,8 +197,8 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
             R.id.card11 -> flip(11)
             R.id.card12 -> flip(12)
             R.id.btn_new_winner -> {
-                val IntentWinnerForm = Intent(this, WinnerFormActivity::class.java)
-                startActivity(IntentWinnerForm)
+                val intentWinnerForm = Intent(this, WinnerFormActivity::class.java)
+                startActivity(intentWinnerForm)
             }
         }
     }

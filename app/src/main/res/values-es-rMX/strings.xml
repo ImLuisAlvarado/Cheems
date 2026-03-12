@@ -9,4 +9,6 @@
     <string name="form_nickname">Apodo:</string>
     <string name="btn_save">Guardar</string>
     <string name="btn_register">Registrarse</string>
+    <string name="register_saved">El registro se guardó correctamente</string>
+    <string name="register_error">Ocurrió un error, no se guardó el registro</string>
 </resources>
